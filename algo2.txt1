@@ -1,0 +1,28 @@
+algorithme:
+Algorithme Orthogonalite_Fonction
+
+Variables :
+    v1, v2 : tableaux de réels
+    n, i : entier
+    ps : réel
+
+Début
+    Lire n
+
+    Pour i de 0 à n-1 faire
+        Lire v1[i]
+    FinPour
+
+    Pour i de 0 à n-1 faire
+        Lire v2[i]
+    FinPour
+
+    ps ← dot_product(v1, v2, n)
+
+    Si ps = 0 alors
+        Afficher "Vecteurs orthogonaux"
+    Sinon
+        Afficher "Vecteurs non orthogonaux"
+    FinSi
+
+Fin
